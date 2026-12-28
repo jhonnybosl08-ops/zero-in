@@ -13,8 +13,8 @@ export const COAST = [
 ];
 export const LOOKS = [
   ['Clean', {}],
-  // An iPhone Photos recipe. Its Black Point -22 lifts the blacks, which is +22 on this Blacks slider.
-  ['Fuji soft', { exp: 3, hi: -36, sh: 16, con: -20, bl: 22, sat: -12, vib: -19, temp: 10, tint: -47, sharp: 5, vig: 30 }],
+  // An iPhone Photos recipe, with a lighter vignette (5, not 30). Its Black Point -22 lifts the blacks, which is +22 on this Blacks slider.
+  ['Fuji soft', { exp: 3, hi: -36, sh: 16, con: -20, bl: 22, sat: -12, vib: -19, temp: 10, tint: -47, sharp: 5, vig: 5 }],
   ['Seaside', { exp: 8, con: -8, hi: -20, sh: 18, fade: 10, temp: -6, sat: 6, sHue: 190, sAmt: 16, hHue: 42, hAmt: 14, grain: 14 }],
   ['Late sun', { temp: 26, tint: 4, con: 8, hi: -14, sat: 8, sHue: 285, sAmt: 10, hHue: 38, hAmt: 26, glow: 26, hal: 22, grain: 16 }],
   ['Disposable', { exp: 10, con: 22, temp: 8, tint: -6, sat: 14, fade: 14, sHue: 170, sAmt: 18, grain: 34, vig: 30, leak: 34, hal: 18, dust: 18 }],
